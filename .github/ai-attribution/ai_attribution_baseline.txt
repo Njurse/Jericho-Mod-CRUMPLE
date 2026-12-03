@@ -1,0 +1,4 @@
+# Commits reachable from these SHAs are exempt from the AI-attribution check: they
+# shipped before the strip rules existed and history is never rewritten.
+# New commits (a push or PR range minus these) are always checked.
+84db59b63138ed982df3e2c45da3a4f5febcfc0d # crumple main
